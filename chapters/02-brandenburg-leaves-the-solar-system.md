@@ -2,9 +2,9 @@
 
 The first piece of music on the Voyager Golden Record is the first movement of Johann Sebastian Bach's Brandenburg Concerto No. 2 in F major. The recording on the disc is by the Munich Bach Orchestra under Karl Richter.
 
-Bach sent the six concertos in 1721 to Christian Ludwig, Margrave of Brandenburg, as a kind of job application. As far as we know the Margrave never paid him for them or had them performed. Two and a half centuries later the second one became the opening track of humanity's message to the galaxy.
+Bach sent the six concertos in 1721 to Christian Ludwig, Margrave of Brandenburg, as a kind of job application. As far as we know the Margrave never paid him for them or had them performed. Two and a half centuries later the second one became the opening music track of humanity's message to the galaxy.
 
-Robert Boettcher, who started this book, was born in Brandenburg. His way of putting it: the landscape was indirectly put into space. Not literally – no pine needles or sand on board – but the name of the region is the first word any alien listener hears, wrapped in a trumpet line that climbs higher than trumpets usually go.
+Robert Boettcher, who started this book, was born in Brandenburg. His way of putting it: the landscape was indirectly put into space. Not literally – no pine needles or sand on board – but the region's name rides on the first piece of music on the record, a trumpet line that climbs higher than trumpets usually go.
 
 So, in a roundabout way, Brandenburg left the solar system before most people leave their village.
 

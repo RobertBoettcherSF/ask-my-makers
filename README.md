@@ -15,7 +15,7 @@ Initiated by Robert Boettcher (RobertBoettcherSF).
 | Layer | What it is | Who can read it |
 |---|---|---|
 | 1. Tables before words | Hydrogen-line clock, binary counting, primes, 3-4-5 geometry, a picture dictionary, and the power and connector diagram for the chip. Also etched in metal. | Anyone who can count and see. **This is the real bridge.** |
-| 2. Pāṇini's rulebook | Sanskrit, chosen as a strict, rule-based human language. | Humans; possibly others after a lot of work. A reasoned choice, not a proven one. |
+| 2. Pāṇini's rulebook | Sanskrit, chosen as a strict, rule-based human language. | Humans; possibly others, only if grounded in layer 1 and after a lot of work. A reasoned choice, not a proven one. |
 | 3. The sleeping model | A small quantized open model on a chip. Wakes when powered, translates between layers 1 and 2, admits uncertainty. | Whoever powers it. Its internal "neuralese" is readable by nobody else. |
 
 Plus a **beacon heartbeat** (a ~60 bpm pattern) that switches on past the heliopause, and a short **music list**: Bach's Brandenburg Concertos, Beethoven's Fifth, Stravinsky's "Sacrificial Dance", and one EDM track.

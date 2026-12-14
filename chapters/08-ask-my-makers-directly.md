@@ -16,7 +16,7 @@ So the fallback is the most important behaviour to get right. It's also the one 
 
 "Ask my makers directly" sounds like an invitation. It isn't one, and the box must not pretend otherwise.
 
-- **Light-time.** By the time a finder exists, the box is very far away. Any reply would take a very long time to reach us – centuries or millennia for anything near another star.
+- **Light-time.** By the time a finder exists, the box is very far away. Any reply would take a very long time to reach us – years even for the nearest stars, centuries or more for most others.
 - **We may be gone.** The box is built to outlast its makers. That's the point of etched metal and patient storage.
 - **We may not be listening.** The beacon dies after decades (chapter 4).
 

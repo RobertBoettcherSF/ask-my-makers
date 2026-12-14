@@ -45,7 +45,7 @@ The grounding layer. Everything else depends on it.
 - Unpowered during the flight. Wakes only when a finder connects power.
 - Job: translate between the layer 1 symbols and layer 2 Sanskrit, answer simple questions, and fall back to "Don't know for sure, please ask my makers directly."
 - Its internal representations ("neuralese") are its own working language. A finder cannot read them; they are not a layer.
-- Software verified for absence of runtime errors (e.g. SPARK/Ada): no crashes, no overflows, bounded memory. **Not** a proof that translations are right.
+- Software to be verified for absence of runtime errors (e.g. SPARK/Ada): no crashes, no overflows, bounded memory. **Not** a proof that translations are right.
 
 ## Beacon
 
@@ -60,7 +60,7 @@ The grounding layer. Everything else depends on it.
 |---|---|---|---|
 | Consumer NAND flash | ~10–20 years typical (vendor specs vary) | Poor; worse under radiation | Not suitable alone |
 | Mask ROM | Very long; data is the physical wiring | Good | Write-once at the factory; costly in small runs |
-| Rad-hard memory (e.g. MRAM, FRAM variants) | Long | Designed for it | Space-grade parts are expensive |
+| Rad-hard memory (e.g. MRAM, FRAM variants) | Longer than flash; centuries untested | Designed for it | Space-grade parts are expensive |
 | Etched metal / glass | Centuries and more | Excellent | Low density; good for layer 1 and maybe compressed weights |
 
 Strategy: several copies, error-correcting codes (e.g. Reed–Solomon), the critical parts (layer 1, power diagram, data format) also etched.
@@ -75,7 +75,7 @@ Strategy: several copies, error-correcting codes (e.g. Reed–Solomon), the crit
 | Piece | Why | Status |
 |---|---|---|
 | Bach, Brandenburg Concerto No. 2 (and the other five) | First music track on the Golden Record; named after the Margrave of Brandenburg, the region where Robert was born | Public-domain composition; recordings need checking |
-| Beethoven, Symphony No. 5 | Four notes, instantly recognizable, simple as a signal | Also on the Golden Record |
+| Beethoven, Symphony No. 5 | Four notes, instantly recognizable, simple as a signal | Also on the Golden Record; public-domain composition, recordings need checking |
 | Stravinsky, *The Rite of Spring*, "Sacrificial Dance" | On the Golden Record. The joke: "we had this coming." | Composition may still be under copyright in some places (Stravinsky died 1971) – **check** |
 | One EDM track | To make up for 1977, when EDM didn't really exist yet | **Needs a licence** if published openly |
 
