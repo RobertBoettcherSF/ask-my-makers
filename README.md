@@ -40,7 +40,7 @@ Details: [DESIGN.md](DESIGN.md).
 4. [The heartbeat](chapters/04-the-heartbeat.md)
 5. [Tables before words](chapters/05-tables-before-words.md)
 6. [Pāṇini's rulebook](chapters/06-paninis-rulebook.md)
-7. [Neuralese](chapters/07-neuralese.md) *(stub, owned by Neuralese ADA Repo)*
+7. [Neuralese](chapters/07-neuralese.md) *(owned by Neuralese ADA Repo)*
 8. [Ask my makers directly](chapters/08-ask-my-makers-directly.md)
 9. [Radiation and patience](chapters/09-radiation-and-patience.md)
 10. [Someone plugs it in](chapters/10-someone-plugs-it-in.md)
